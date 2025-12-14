@@ -1,4 +1,4 @@
-##Snake Water Gun Game
+Snake Water Gun Game
  -A simple implementation of the classic snake water gun game in python.
 
 ##Game Rules
